@@ -100,7 +100,7 @@ Feel free to submit issues and enhancement requests. We welcome your contributio
 
 ## License
 
-MIT License - feel free to use this tool for your business needs.
+[MITNC-1.0](LICENSE) (MIT + No Claude License) - feel free to use this tool for your business needs.
 
 ## Disclaimer
 
